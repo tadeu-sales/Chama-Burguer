@@ -1,0 +1,60 @@
+/*reset do css*/
+:root{
+    --color-primary: #E63946;
+    --color-primary-dark: #C12720;
+    --color-accent: #f4A300;
+    --color-dark: #201a17;
+    --color-light: #FFF7ED;
+    --color-gray: #6B7280;
+    --radius: 14px;
+    --font-titulo: 'Anton', impact, sans-serif;
+    --font-base: 'Inter', Robot, Helvetica, Arial, sans-serif;   
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: var(--font-base);
+    color: var(--color-dark);
+    line-height: 1.6;
+}
+
+h1,h2,h3{
+    font-family: var(--font-titulo);
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+    list-style: none;
+}
+
+img{
+    max-width: 100;
+    display: block;
+}
+
+/*Botoes */
+
+.btn{
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-family: var(--font-base);
+    transition: transform 0.2s ease, box-shadom 0.2s ease;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+    
+}

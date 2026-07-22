@@ -1,23 +1,274 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chama Burguer</title>
-    <style>
-        body{
-        font-family: sans-serif;
-        text-align: center;
-        padding: 50px;
-        }
-        h1{
-            color: #007bff;
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🔥Chama Burguer🔥</title>
+    <script src="https://kit.fontawesome.com/5dade9b74e.js" crossorigin="anonymous"></script>
+    <link rel=”stylesheet” href=”style.css”>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a href="#" class="logo"> 🔥CHAMA BURGUER </a>
 
-        }
-    </style>
-</head>
-<body>
-    <h1>Projeto Chama Burguer</h1>
-    <p>Iniciando nosso controle de versao</p>
-</body>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#cardapio">cardápio</a></li>
+          <li><a href="#sobre">sobre</a></li>
+          <li><a href="#depoimento">depoimentos</a></li>
+          <li><a href="#reserva">reserva</a></li>
+          <li><a href="#contato">contato</a></li>
+        </ul>
+        <a href="#pedir" class="btn btn-nav">Peça Agora</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+          ≡
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <h1>Burger de verdade,<br />na brasa.</h1>
+            <p>
+              Pão brioche, carne 160g grelhada na hora e ingredientes
+              fresquinhos — sem atalho, sem enrolação.
+            </p>
+            <a href="#cardapio" class="btn btn-primary">ver cardápio</a>
+          </div>
+          <div class="hero-imagem">
+            <img
+              src="assets/icons/burger-classico.svg"
+              alt="Ilustração de um hamburguer Classico"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="menu" id="cardapio">
+        <h2>Nosso cardápio</h2>
+        <div class="menu-cards">
+          <article class="menu-card">
+            <div class="menu-icon">
+              <img
+                src="assets/icons/burger-classico.svg"
+                alt="Ilustração de um hamburguer Classico"
+              />
+            </div>
+            <div>
+              <h3>Clássicos</h3>
+              <p>Pão brioche, carne 160gr, queijo, alface e tomate</p>
+              <span class="price">R$ 24,90</span>
+              <button
+                class="add-to-card"
+                data-name="Clássicos"
+                data-price="24.90"
+              >
+                Adicionar o pedido
+              </button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <span class="badge">mais pedido</span>
+            <div class="menu-icon">
+              <img
+                src="assets/icons/burger-bacon.svg"
+                alt="Ilustração de um hamburguer bacon"
+              />
+            </div>
+            <div>
+              <h3>Bacon</h3>
+              <p>Tudo do clássico + fatias generosas de bacon crocante</p>
+              <span class="price">R$ 28,90</span>
+              <button class="add-to-card" data-name="Bacon" data-price="28.90">
+                Adicionar o pedido
+              </button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-icon">
+              <img
+                src="assets/icons/burger-veggie.svg"
+                alt="Ilustração de um hamburguer Veggie"
+              />
+            </div>
+            <div>
+              <h3>Veggie</h3>
+              <p>Hamburguer de grão-de-bico, queijo, alface e cebola roxa</p>
+              <span class="price">R$ 26,90</span>
+              <button class="add-to-card" data-name="Veggie" data-price="26.90">
+                Adicionar o pedido
+              </button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-icon menu-icon-combo">
+              <img src="assets/icons/fritas.svg" alt="Porção de Fritas" />
+              <img src="assets/icons/bebida.svg" alt="bebida" />
+            </div>
+            <div>
+              <h3>Combo fritas + refri</h3>
+              <p>Fritas crocantes mais refrigerante gelado para completar</p>
+              <span class="price">R$ 12,90</span>
+              <button
+                class="add-to-card"
+                data-name="Combo Fritas + Refri"
+                data-price="12.90"
+              >
+                Adicionar o pedido
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="sobre">
+        <div class="zbout-image">
+          <img
+            src="assets/images/sobre-burger.jpg"
+            alt="Cozinha do Chama Burguer"
+            width="800"
+            height="500"
+          />
+        </div>
+        <div class="about-text">
+          <span class="section-label"> Nossa História </span>
+          <h2>Comida de boteco, com capricho de restaurante</h2>
+          <p>
+            O Chama Burger começou numa churrasqueira de quintal, testando
+            receitas com os amigos. Hoje, o método continua o mesmo: carne
+            grelhada na brasa, pão fresco do dia e ingredientes comprados na
+            feira — só que agora pra atender o bairro inteiro.
+          </p>
+          <a href="#cardapio" class="link-arrow">ver cardápio completo</a>
+        </div>
+      </section>
+
+      <section class="testimonials" id="depoimentos">
+        <h2>Quem prova, volta</h2>
+        <div class="testimonials-cards">
+          <article class="testimonial">
+            <img
+              src="assets/images/avatar-pc.png"
+              alt="Foto de Pedro Costa"
+              class="avatar"
+            />
+            <p class="quote">
+              "Melhor bacon burger da região, sem exagero. O ponto da carne é
+              sempre perfeito."
+            </p>
+            <!--quote citar-->
+            <p class="author">Pedro Costa <span>— cliente frequente</span></p>
+          </article>
+          
+          <article class="testimonial">
+            <img
+              src="assets/images/avatar-mr.png"
+              alt="Foto de Marina Rocha"
+              class="avatar"
+            />
+            <p class="quote">
+              "O veggie surpreende até quem come carne. Peço toda semana com a
+              galera do trabalho."
+            </p>
+            <p class="author">Marina Rocha <span>— cliente frequente</span></p>
+          </article>
+
+          <article class="testimonial">
+            <img
+              src="assets/images/avatar-tl.png"
+              alt="Foto de Thiago Lima"
+              class="avatar"
+            />
+            <p class="quote">
+              "Pedi pro aniversário de 20 pessoas e todo mundo elogiou. Entrega
+              rápida também."
+            </p>
+            <p class="author">Thiago Lima <span>— cliente de evento</span></p>
+          </article>
+        
+        </div>
+      </section>
+
+      <section class="reservation" id="reserva">
+        <h2>Reserve sua mesa</h2>
+         <p>Prefere comer no salão? Deixe seus dados que confirmamos por telefone.</p>
+
+         <form class="reservation-form" id="reservationForm">
+            <div class="form-row">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </div>
+            <div class="form-row">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required>
+            </div>
+            </div>
+            <div class="form-row">
+                <label for="data">data</label>
+                <input type="date" id="data" name="data" required>
+            </div>
+            <div class="form-row">
+                <label for="pessoas">Número de pessoas</label>
+                <select name="pessoas" id="pessoas">
+                <option value="1">1 pessoa</option>
+                <option value="2">2 pessoas</option>
+                <option value="3">3 pessoas</option>
+                <option value="4">4 pessoas</option>
+                <option value="5">5 pessoas</option>
+                </select>
+            </div>
+            <div class="form-row form-row-full">
+              <label for="mensagem">Observações (opcional)</label>
+              <textarea name="mensagem" id="mensagem" rows="3" placeholder="Alguma preferência ou restrição alimentar"></textarea>
+            </div>
+            <div class="form-row form-row-full">
+              <label for="foto">foto de referencia (opcional)</label>
+              <input type="file" id="foto" name="foto" accept="image/*">
+              <img class="foto-preview" alt="Previa da imagem selecionada" id="fotoPreview">
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">Confirmar Reserva</button>
+         </form>
+         <div class="reservation-confirmation" id="reservationConfirmation"></div>
+      </section>  
+
+      <section class="cta" id="pedir">
+        <h2>Bateu a fome?</h2>
+        <p>Peça pelo delivery ou venha comer no salão - abrimos todos os dias, das 18hs a meia-noite</p>
+
+      </section>
+
+      <footer class="site-footer">
+        <div>
+          <p>&copy; 2026 Chama Burguer  - rua das Brasa,123 São Caetano do Sul</p>
+          <p class="footer-hours">Todos os dias, das 10hs a meia noite</p>
+        </div>
+
+      </footer>
+
+
+      <div>
+        <p>&copy; 2026 Chama Burguer  - rua das Brasa,123 São Caetano do Sul</p>
+        
+          <img src="./assets/images/" alt="">
+          <p>0 items R$ 0,00</p>
+        </div>
+        <div>        
+          <ul class="footer-links">
+            <li><a href="#" arial-label="Instagram"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a></li>
+            <li><a href="#" arial-label="Facebook"><i class="fa-brands fa-facebook"></i><span>Facebook</span></a></li>
+            <li><a href="#" arial-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a></li>
+            <li><a href="#" arial-label="TikTok"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a></li>
+            <li><a href="#" arial-label="Ver no mapa"><i class="fa-solid fa-location-dot"></i><span>Ver no mapa</span></a></li>
+        </ul>
+        </div>
+      </footer>
+
+      <div class="cart-sumary" id="cartSumary">
+        <span class="cart-icon"></span>
+        <span id="cartCount">0</span>- itens - <span id="cartTotal">R$ 0,00</span>
+      </div>
+    </main>
+  </body>
 </html>
